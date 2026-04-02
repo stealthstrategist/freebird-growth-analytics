@@ -120,3 +120,14 @@ This leaves margin to absorb uncertainty in attribution, early-cohort extrapolat
 10+ years in DTC and subscription analytics (Hims \& Hers, Dollar Shave Club, Glossier, Noom)  
 [satyra.ca@gmail.com](mailto:satyra.ca@gmail.com)
 
+## Dashboard Previews
+
+![Cohort CM](screenshots/Screenshot%202026-04-01%20154421.png)
+
+![CAC Guardrails](screenshots/Screenshot%202026-04-01%20154428.png)
+
+![Survival Curves](screenshots/Screenshot%202026-04-01%20154440.png)
+
+![Channel Economics](screenshots/Screenshot%202026-04-01%20154448.png)
+
+![Payback Simulator](screenshots/Screenshot%202026-04-01%20154500.png)
